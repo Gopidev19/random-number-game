@@ -1,0 +1,40 @@
+<html lang="en">
+<head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Document</title>
+</head>
+<body>
+      <h1>Guess the Number</h1>
+<input type="text" name="" id="user">
+<button onclick="result()">Check</button>
+<p id="v">You are Wrong/Right</p>
+<p id="score">Score: 10</p>
+<script>
+    var random=Math.floor(Math.random()*10)+1;
+    console.log(random);
+
+    var guess=document.getElementById("user");
+    var v=document.getElementById("v");
+    
+    var score=10;
+    var s=document.getElementById("score")
+
+    function result(){
+    var uservalue=Number(guess.value);
+      if(random==uservalue){
+            v.textContent="You are Right";
+            alert("YOU WON..")
+      }
+      else
+      {
+            console.log(random)
+            score=score-1
+            s.textContent="Your Score :"+score
+            v.textContent="You are Wrong";
+      }
+    }
+
+</script>
+</body>
+</html>
